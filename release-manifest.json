@@ -9,7 +9,6 @@
       "assetBytes": 205311744,
       "uncompressedBytes": 513839300,
       "entryCount": 221,
-      "sha256": "9f281e2691450b2279e2daa6edd3983c6c2752ba5fbdc1f201a41a7a4a525252",
       "downloadUrl": "https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Windows-x64.zip"
     },
     {
@@ -18,7 +17,6 @@
       "assetBytes": 199677638,
       "uncompressedBytes": 510629363,
       "entryCount": 216,
-      "sha256": "ae6edecb7d5d07223a39cf2412d8c913fda1759260832267c198c7fce5b51673",
       "downloadUrl": "https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Linux-x86_64.tar.gz"
     },
     {
@@ -27,7 +25,6 @@
       "assetBytes": 210390281,
       "uncompressedBytes": 530058199,
       "entryCount": 222,
-      "sha256": "c04e6b15e2a14387525226083b914e7b57c0bb0e265a172908f7287f3c52c0a6",
       "downloadUrl": "https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-macOS.tar.gz"
     },
     {
@@ -36,7 +33,6 @@
       "assetBytes": 220468549,
       "uncompressedBytes": 498365918,
       "entryCount": 1679,
-      "sha256": "9b4d85888e5c6eaa7f0ee16fdf3c5f29fd03682718e9018a6494b7829419fa58",
       "downloadUrl": "https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Android-arm64.apk"
     }
   ],

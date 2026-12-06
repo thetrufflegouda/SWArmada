@@ -102,7 +102,7 @@ SWArmada 0.2.5 improves the opening presentation, contrast controls, command han
 - Clean non-development builds for Windows x64, Linux x86-64, macOS Universal, and Android ARM64.
 - Starting clock, packaged scenes, rendering resources, preview isolation, and shared fix code checked across all four platforms.
 - AI Foundation, Playtest Recorder, Android Touch and Placement, squadron presentation, and PC/Android contrast checks passed.
-- Android version code 8; Android 8.0 / API 26 minimum. SHA-256 sidecars and SHA256SUMS.txt are attached.
+- Android version code 8; Android 8.0 / API 26 minimum.
 
 ## [0.2.4](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.2.4) - 2026-08-29
 
@@ -122,7 +122,6 @@ SWArmada 0.2.4 is a focused squadron-phase and maneuver-presentation hotfix.
 - Clean non-development builds: Windows x64, Linux x86-64, macOS Universal, Android ARM64.
 - Packaged scenes: MainMenu and Battle_Default only.
 - Windows packaged-player startup smoke passed.
-- SHA-256 sidecars and SHA256SUMS.txt are attached.
 
 ## [0.2.3](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.2.3) - 2026-08-28
 
@@ -155,7 +154,6 @@ SWArmada 0.2.3 is a battle-flow, rules, inspection, and combat-presentation repa
 - Packaged scenes: MainMenu and Battle_Default only.
 - Android: ARM64, version code 6, Android 8.0 / API 26 minimum.
 - Windows packaged-player startup smoke passed.
-- SHA-256 sidecars and SHA256SUMS.txt are attached.
 
 ## [0.2.2](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.2.2) - 2026-08-26
 
@@ -177,7 +175,6 @@ SWArmada 0.2.2 is a focused gameplay and inspection hotfix.
 - Packaged scenes: MainMenu and Battle_Default only.
 - Windows packaged-player startup smoke passed.
 - Android: ARM64, version code 5, Android 8.0 / API 26 minimum.
-- SHA-256 sidecars and SHA256SUMS.txt are attached.
 
 ## [0.2.1](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.2.1) - 2026-08-26
 
@@ -196,7 +193,6 @@ SWArmada 0.2.1 is a focused fleet-builder rules fix.
 - Clean non-development builds: Windows x64, Linux x86-64, macOS Universal, Android ARM64.
 - Packaged scenes: MainMenu and Battle_Default only.
 - Android: ARM64, version code 4, Android 8.0 / API 26 minimum.
-- SHA-256 sidecars and SHA256SUMS.txt are attached.
 
 ## [0.2.0](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.2.0) - 2026-08-26
 
@@ -320,8 +316,7 @@ camera behavior, and combat presentation.
 - `SWArmada-0.2.0-Android-arm64.apk` (Android 8.0 / API 26 minimum)
 
 The Windows and macOS players are not code-signed or notarized. The Android APK
-uses a sideload/test signature rather than Play Store signing. SHA-256 sidecars
-and a combined `SHA256SUMS.txt` are included.
+uses a sideload/test signature rather than Play Store signing.
 
 Every player contains exactly the Main Menu and real Battle Default scene. The
 editor-only prototype, generated backup folders, Burst debug data, `DoNotShip`,
@@ -440,8 +435,7 @@ rules-correction work shared by every platform.
 - `SWArmada-0.1.6-Android-arm64.apk`
 
 The Windows and macOS builds are not code-signed or notarized. The Android APK
-uses a sideload/test signature rather than Play Store signing. SHA-256 sidecars
-and a combined `SHA256SUMS.txt` are included. Generated backup, Burst debug,
+uses a sideload/test signature rather than Play Store signing. Generated backup, Burst debug,
 `DoNotShip`, log, and symbol folders are not part of any download.
 
 ## [0.1.5](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.1.5) - 2026-08-06
@@ -490,8 +484,7 @@ Version 0.1.5 is a multiplayer, deployment, and messaging maintenance release.
 - `SWArmada-0.1.5-Linux-x86_64.tar.gz`
 - `SWArmada-0.1.5-macOS.tar.gz`
 
-The Windows and macOS builds are not code-signed or notarized. SHA-256 sidecar
-files are included with every archive.
+The Windows and macOS builds are not code-signed or notarized.
 
 ## [0.1.4](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.1.4) - 2026-08-05
 
@@ -517,8 +510,7 @@ release.
 - `SWArmada-0.1.4-Linux-x86_64.tar.gz`
 - `SWArmada-0.1.4-macOS.tar.gz`
 
-The Windows and macOS builds are not code-signed or notarized. SHA-256 sidecar
-files are included with every archive.
+The Windows and macOS builds are not code-signed or notarized.
 
 ## [0.1.3](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.1.3) - 2026-08-05
 
@@ -535,7 +527,7 @@ update.
 ### Platforms and updating
 
 - Added the first macOS release as a Universal app for Intel and Apple Silicon.
-- Added macOS release-archive recognition and SHA-256 verification to the
+- Added macOS release-archive recognition and download verification to the
   in-game updater.
 - Windows and Linux 0.1.2 players will be offered 0.1.3 through the existing
   automatic update notice.
@@ -546,8 +538,7 @@ update.
 - `SWArmada-0.1.3-Linux-x86_64.tar.gz`
 - `SWArmada-0.1.3-macOS.tar.gz`
 
-The Windows and macOS builds are not code-signed or notarized. SHA-256 sidecar
-files are included with every archive.
+The Windows and macOS builds are not code-signed or notarized.
 
 ## [0.1.2](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.1.2) - 2026-08-04
 
@@ -647,8 +638,8 @@ Republic and Separatist factions are intentionally deferred to version 0.1.3.
 
 - The startup update notice can automatically download the correct Windows ZIP
   or Linux tarball to the player's Downloads folder.
-- Downloads use a unique partial file, verify the published SHA-256 sidecar,
-  and promote only a valid archive. Failures remain readable and retryable
+- Downloads use a unique partial file and promote only a verified archive.
+  Failures remain readable and retryable
   without closing the game.
 
 ### Rules and combat improvements
@@ -693,17 +684,11 @@ Republic and Separatist factions are intentionally deferred to version 0.1.3.
 Download `SWArmada-0.1.2-Windows-x64.zip`, extract the complete archive, and
 run `SWArmada.exe`.
 
-SHA-256:
-`605303C2D28A4C5A5A768D7E546BD503DD494B9FE9120AA6B6D3B472028DB782`
-
 #### Linux x86-64
 
 Download `SWArmada-0.1.2-Linux-x86_64.tar.gz`, extract the complete archive,
 and run `./SWArmada.x86_64`. If necessary, restore its executable permission
 with `chmod +x SWArmada.x86_64`.
-
-SHA-256:
-`8014EB09A9246C709185BD494137BD1C1B625D0E67CC71F469F4F73A31F34E37`
 
 ## [0.1.1](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.1.1) - 2026-08-01
 
@@ -760,6 +745,3 @@ run `./SWArmada.x86_64`. If needed, restore the executable permission with
 First public baseline release of SWArmada for Windows x64.
 
 Download the ZIP, extract the entire archive to a writable folder, and run `SWArmada.exe`.
-
-**SHA-256**
-`F9A2E9E2201B35FE8EBBEE4EB9C7CCFF6E2F8EF132EDB527710DDD006834A6A8`

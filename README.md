@@ -160,29 +160,6 @@ Open, or approve it under Privacy & Security, on first launch.
 This is a sideload/test-signed APK rather than a Google Play release. Android
 uses the device's native landscape resolution and exposes only the frame-rate
 limit in display settings.
-### Verify the download
-
-SHA-256 checksums:
-
-```text
-9f281e2691450b2279e2daa6edd3983c6c2752ba5fbdc1f201a41a7a4a525252  SWArmada-0.2.7-Windows-x64.zip
-ae6edecb7d5d07223a39cf2412d8c913fda1759260832267c198c7fce5b51673  SWArmada-0.2.7-Linux-x86_64.tar.gz
-c04e6b15e2a14387525226083b914e7b57c0bb0e265a172908f7287f3c52c0a6  SWArmada-0.2.7-macOS.tar.gz
-9b4d85888e5c6eaa7f0ee16fdf3c5f29fd03682718e9018a6494b7829419fa58  SWArmada-0.2.7-Android-arm64.apk
-```
-
-In PowerShell, compare it with:
-
-```powershell
-Get-FileHash .\SWArmada-0.2.7-Windows-x64.zip -Algorithm SHA256
-```
-
-On Linux, compare it with:
-
-```bash
-sha256sum SWArmada-0.2.7-Linux-x86_64.tar.gz
-```
-
 ## How it plays
 
 Start by creating a fleet from the available ships, squadrons, upgrades, and

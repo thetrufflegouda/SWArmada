@@ -1,5 +1,7 @@
 # SWArmada
 
+[![Download for Windows x64](docs/downloads/windows.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Windows-x64.zip) [![Download for Mac](docs/downloads/macos.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-macOS.tar.gz) [![Download for Linux x64](docs/downloads/linux.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Linux-x86_64.tar.gz) [![Download for Android ARM64](docs/downloads/android.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Android-arm64.apk)
+
 ![Version](https://img.shields.io/badge/version-0.2.7-00d9ff)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Linux%20x86__64%20%7C%20macOS%20Universal%20%7C%20Android%20ARM64-6e7b8b)
 ![Status](https://img.shields.io/badge/status-early%20development-f08b32)

@@ -1,6 +1,6 @@
 # SWArmada
 
-[![Download for Windows x64](docs/downloads/windows.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Windows-x64.zip) [![Download for Mac](docs/downloads/macos.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-macOS.tar.gz) [![Download for Linux x64](docs/downloads/linux.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Linux-x86_64.tar.gz) [![Download for Android ARM64](docs/downloads/android.svg)](https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Android-arm64.apk)
+[![Download for Windows x64](docs/downloads/windows.svg)][windows-download] [![Download for Mac](docs/downloads/macos.svg)][macos-download] [![Download for Linux x64](docs/downloads/linux.svg)][linux-download] [![Download for Android ARM64](docs/downloads/android.svg)][android-download]
 
 ![Version](https://img.shields.io/badge/version-0.2.7-00d9ff)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Linux%20x86__64%20%7C%20macOS%20Universal%20%7C%20Android%20ARM64-6e7b8b)
@@ -14,7 +14,7 @@ movement, firing arcs, range bands, commands, defense tokens, upgrades, and
 objectives into a playable digital format wrapped in a retro tactical CRT
 interface.
 
-[Download](#download-and-install) · [Features](#features) ·
+[Install](#download-and-install) · [Features](#features) ·
 [Screenshots](#screenshots) · [Changelog](CHANGELOG.md) ·
 [Project status](#project-status) ·
 [Credits](#credits-and-acknowledgements)
@@ -118,12 +118,9 @@ or browse the full [changelog](CHANGELOG.md).
 The current public build is **SWArmada 0.2.7** for **Windows x64**,
 **Linux x86-64**, **macOS Universal**, and **Android ARM64**.
 
-1. Open the [`v0.2.7` release](https://github.com/thetrufflegouda/SWArmada/releases/tag/v0.2.7).
-2. Download the archive for your platform.
-
 ### Windows x64
 
-1. Download `SWArmada-0.2.7-Windows-x64.zip`.
+1. Download [`SWArmada-0.2.7-Windows-x64.zip`][windows-download].
 2. Extract the entire ZIP to a writable folder.
 3. Run `SWArmada.exe`.
 
@@ -133,7 +130,7 @@ not code-signed.
 
 ### Linux x86-64
 
-1. Download `SWArmada-0.2.7-Linux-x86_64.tar.gz`.
+1. Download [`SWArmada-0.2.7-Linux-x86_64.tar.gz`][linux-download].
 2. Extract the entire archive.
 3. Run `./SWArmada.x86_64` from the extracted folder.
 
@@ -142,7 +139,7 @@ does not preserve it, run `chmod +x SWArmada.x86_64` first.
 
 ### macOS Universal
 
-1. Download `SWArmada-0.2.7-macOS.tar.gz`.
+1. Download [`SWArmada-0.2.7-macOS.tar.gz`][macos-download].
 2. Extract the entire archive.
 3. Open `SWArmada.app`.
 
@@ -152,7 +149,7 @@ Open, or approve it under Privacy & Security, on first launch.
 
 ### Android ARM64
 
-1. Download `SWArmada-0.2.7-Android-arm64.apk` on an ARM64 device running
+1. Download [`SWArmada-0.2.7-Android-arm64.apk`][android-download] on an ARM64 device running
    Android 8.0 / API 26 or newer.
 2. Allow your browser or file manager to install unknown apps when prompted.
 3. Open the APK and install SWArmada.
@@ -160,6 +157,12 @@ Open, or approve it under Privacy & Security, on first launch.
 This is a sideload/test-signed APK rather than a Google Play release. Android
 uses the device's native landscape resolution and exposes only the frame-rate
 limit in display settings.
+
+[windows-download]: https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Windows-x64.zip
+[linux-download]: https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Linux-x86_64.tar.gz
+[macos-download]: https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-macOS.tar.gz
+[android-download]: https://github.com/thetrufflegouda/SWArmada/releases/download/v0.2.7/SWArmada-0.2.7-Android-arm64.apk
+
 ## How it plays
 
 Start by creating a fleet from the available ships, squadrons, upgrades, and
